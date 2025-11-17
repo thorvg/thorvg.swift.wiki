@@ -1,6 +1,6 @@
 # Release Policy
 
-This document outlines the release policy for ThorVG.Swift, including versioning, release cadence, testing requirements, and procedures. The information about ThorVG's official release managers are as follows:
+This document outlines the release policy for ThorVG.Swift, including versioning, release cadence, testing requirements, and procedures. The information about ThorVG.Swift's official release managers are as follows:
 
 - [Andy-French](https://github.com/andyf-canva)
 
