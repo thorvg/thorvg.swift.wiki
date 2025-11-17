@@ -1,10 +1,10 @@
-# ThorVG-Swift Build System
+# ThorVGSwift Build System
 
-This document explains how ThorVG.Swift builds and packages the ThorVG library for distribution via Swift Package Manager.
+This document explains how ThorVG Swift builds and packages the ThorVG library for distribution via Swift Package Manager.
 
 ## Overview
 
-ThorVG.Swift uses a **pre-built binary** approach rather than compiling C++ source directly through Swift Package Manager. The build process:
+ThorVGSwift uses a **pre-built binary** approach rather than compiling C++ source directly through Swift Package Manager. The build process:
 
 1. Compiles ThorVG as a **static library** (`.a` files) using its native **Meson** build system
 2. Builds for multiple platforms: macOS (arm64 + x86_64), iOS (arm64), iOS Simulator (arm64)
@@ -222,7 +222,7 @@ lib/                         # ← Don't commit (in .gitignore)
 
 ## How Swift Package Manager Uses the XCFramework
 
-When a user adds ThorVG.Swift to their `Package.swift`:
+When a user adds ThorVGSwift to their `Package.swift`:
 
 ```swift
 dependencies: [
