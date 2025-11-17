@@ -1,10 +1,10 @@
 # Release Policy
 
-This document outlines the release policy for ThorVGSwift, including versioning, release cadence, testing requirements, and procedures.
+This document outlines the release policy for ThorVG.Swift, including versioning, release cadence, testing requirements, and procedures.
 
 ## Versioning
 
-ThorVGSwift follows [Semantic Versioning 2.0.0](https://semver.org/) (SemVer):
+ThorVG.Swift follows [Semantic Versioning 2.0.0](https://semver.org/) (SemVer):
 
 ```
 MAJOR.MINOR.PATCH
@@ -210,7 +210,7 @@ git push origin v0.1.0
 ### 5. Create GitHub Release
 
 1. Go to: https://github.com/thorvg/thorvg.swift/releases/new?tag=v0.1.0
-2. Title: `ThorVGSwift v0.1.0`
+2. Title: `ThorVG.Swift v0.1.0`
 3. Copy the relevant section from docs/CHANGELOG.md into the release notes
 4. Enhance with:
    - **Highlights**: Call out major features
